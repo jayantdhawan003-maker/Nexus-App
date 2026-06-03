@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "name": "nexus-chat",
+  "builds": [
+    { "src": "public/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/public/index.html" }
+  ],
+  "env": {
+    "BACKEND_URL": "@backend_url"
+  }
+}
